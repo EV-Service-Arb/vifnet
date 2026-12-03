@@ -89,7 +89,7 @@ nix run .#container-smoke  # boot it and hold it to its contract (Linux + docker
 
 The image listens on the flake's `sitePort` and keeps leads in `/data`. Its settings come from
 `deploy/config.nix`. Pushing a `v*` tag builds the image and publishes it to
-`ghcr.io/service-arb/vifnet`: `nix run .#publish` makes the tag.
+`ghcr.io/ev-service-arb/vifnet`: `nix run .#publish` makes the tag.
 
 The palette is `assets/brand.toml`; `npm run palette` regenerates
 `app/brand.css` from it, and a test fails when the two disagree. The photos on
